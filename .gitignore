@@ -1,0 +1,42 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.log
+
+# Virtual environments
+.venv
+.venv311/
+venv311/
+
+# Local configuration and data
+.env
+.env.*
+!.env.example
+data/
+*.pdf
+
+# Frontend dependencies and build output
+src/ui/node_modules/
+src/ui/.next/
+src/ui/out/
+src/ui/tsconfig.tsbuildinfo
+
+# Local environment exports and scratch files
+r.txt
+test.txt
+
+# Internal design & planning notes (optional)
+designs/
+consolidation_v2_implementation_plan.md
+pdf_export_plan.md
+tabular_rag_plan_v2_evaluation.md
+
+# Manual scratch/debug scripts (optional)
+test scripts/
+
+VARIANTS_INTERVIEW_GUIDE.md
+IMPLEMENTATION_CHANGES_REFERENCE.md
